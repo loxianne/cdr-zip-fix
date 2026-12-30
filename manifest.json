@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "CDR.ZIP Fix",
+  "version": "1.0.0",
+  "description": "Automatically removes the unwanted .zip suffix appended to CorelDRAW (.cdr) downloads.",
+  "permissions": ["downloads"],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
